@@ -1,0 +1,135 @@
+/* === HEADER === */
+header {
+ background: #44274d;
+ color: #faffb0;
+ padding: 15px 20px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+
+body {
+    background-color: #b773df;
+}
+
+header h1 {
+ font-size: 1.8rem;
+}
+
+
+nav ul {
+ list-style: none;
+ display: flex;
+ gap: 15px;
+}
+
+
+nav a {
+ color: #f6ff7c;
+ text-decoration: none;
+ padding: 5px 10px;
+ transition:  0.3s;
+}
+
+
+nav a:hover,
+nav a.active {
+ background: #682e3d;
+ border-radius: 5px;
+}
+
+
+
+
+/* === CART PAGE === */
+
+
+
+
+
+
+.cart {
+ padding: 30px 20px;
+ max-width: 800px;
+ margin: auto;
+}
+
+
+.cart h2 {
+ text-align: center;
+ margin-bottom: 20px;
+}
+
+
+#cart-items {
+ background: #f3e1ff;
+ border-radius: 8px;
+ padding: 15px;
+ box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+ margin-bottom: 20px;
+}
+
+
+.cart-items {
+ display: flex;
+ justify-content: space-between;
+ padding: 10px 0;
+ border-bottom: 1px solid #5b3864;
+}
+
+
+.cart-items:last-child {
+ border-bottom: none;
+}
+
+
+.cart-items button {
+ background: #dc3545;
+ color: #ffffff;
+ border: none;
+ padding: 5px 10px;
+ border-radius: 5px;
+ cursor: pointer;
+ transition: background 0.3s;
+}
+
+
+.cart-items button:hover {
+ background: #b52a37;
+}
+
+
+#cart-total {
+ text-align: right;
+ font-size: 1.2rem;
+ font-weight: bold;
+ margin-top: 10px;
+}
+
+
+#clear-cart {
+ display: block;
+ background: #513972;
+ color: #fff;
+ border: none;
+ padding: 10px 15px;
+ border-radius: 5px;
+ cursor: pointer;
+ margin: 20px auto 0;
+ transition: background 0.3s;
+}
+
+
+#clear-cart:hover {
+ background: #857197;
+}
+
+
+/* === FOOTER === */
+footer {
+ background: #44274d;
+ color: #fff4b8;
+ text-align: center;
+ padding: 15px;
+ margin-top: 30px;
+}
